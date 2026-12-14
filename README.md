@@ -1,3 +1,7 @@
+> **Moved (2026-12-14).** A2 is now part of [Borami-hub/daily-news](https://github.com/Borami-hub/daily-news)
+> (`content/a2/`, `kit/a2/`); students switch 基础 A2 / 进阶 C1 at the top of the app. This repo is no longer
+> updated; its web page redirects to https://borami-hub.github.io/daily-news/a2/.
+
 # 每日精读 A2 · Daily Reading A2
 
 Daily English reading for junior-high students at A2 level (Cambridge KET standard). Same model as
